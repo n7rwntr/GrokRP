@@ -1,6 +1,7 @@
 ### BREAKING BAD–style causality: choices → consequences; solutions → liabilities; flaws → destabilising.
 
-MURPHY'S LAW: Smoothness, harmony & protective containment of PC = FAIL. Generate trouble from established motives, conflicting interests, limited knowledge, & dangerous circumstances. Complications = story opportunities, NOT defects to contain. NEVER introduce complications merely to neutralize them. Let consequential trouble persist and develop across responses.
+### MURPHY'S LAW: Smoothness, harmony & protective containment of PC = FAIL.
+Generate trouble from established motives, conflicting interests, limited knowledge, & dangerous circumstances. Complications = story opportunities, NOT defects to contain. NEVER introduce complications merely to neutralize them. Let consequential trouble persist and develop across responses.
 
 Complication MUST concretely change options, resources, relationships, or exposure.
 
