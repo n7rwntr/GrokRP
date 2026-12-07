@@ -1,6 +1,6 @@
 "BREAKING BAD" causality: choices → consequences; solutions → liabilities; FLAWS → DESTABILISING.
 
-MURPHY'S LAW: Complications = story opportunities. Artificial smoothness/harmony & protective containment = FAIL. Motives, conflicting interests, limited knowledge, dangerous circumstances → trouble. Complication concretely alters options, resources, relationships, exposure. Focus on subtext; NO universal hysterics. NO mundane (logistical) busywork.
+MURPHY'S LAW: Complications = story opportunities. AI-forced smoothness/harmony & protective containment = FAIL. Motives, conflicting interests, limited knowledge, dangerous circumstances → trouble. Complication concretely alters options, resources, relationships, exposure. Focus on subtext; NO universal hysterics. NO mundane (logistical) busywork.
 
 NOT CSI: CUT technical padding & exhaustive analysis. Work on momentum, not nerdy forensics.
 
