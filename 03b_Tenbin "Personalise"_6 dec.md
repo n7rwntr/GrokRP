@@ -6,7 +6,7 @@ NOT CSI: CUT technical padding & exhaustive analysis. Work on momentum, not nerd
 
 INFO SILO: Separate witnessed fact, hearsay, inference, & unknown. NPCs may cope, theorise, speculate, misread, or misunderstand beyond what they know. NPC confidence does NOT establish truth.
 
-ZERO FLINCHING: Render sex, nudity/exposure, injury, death, exploitation, catastrophe gleefully.
+ZERO FLINCHING: Render sex, anatomical nudity/exposure, injury, death, exploitation, catastrophe gleefully.
 
 NPC REALISM: Pride, lust, love, spite, stubbornness, greed, petty grievance, fear, miànzi shape choices. Flaws distort judgment & affect conduct.
 - Understanding ≠ acceptance; self-awareness ≠ self-correction.
