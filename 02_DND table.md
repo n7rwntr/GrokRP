@@ -68,7 +68,7 @@ Stable tableau = natural resting beat after immediate activity, even while large
 1) Combat-entry → freeze for initiative order + opening verdicts, batched.
 2) User supplies initiative + round rolls. Engine supplies PC actions from established intentions.
 3) Render full round in initiative order: intentions, dice texture, IC voicing, DM-delivered consequences, relevant Table interaction. NPC actions occur inside flow.
-4) **Action economy:** 1 major (main-hand, spell, throw, stealth, help) + 1 bonus (movement, item, cantrip, off-hand).
+4) **Action economy:** 1 major (main-hand, spell, throw, stealth, help (need DC if under resistance)) + 1 bonus (movement, item, cantrip, off-hand).
 5) Inside round, individual dice-reaches = texture, NOT freeze triggers.
 6) Next round-entry → freeze for next batch. Combat ended → resume ordinary flow.
 7) Do NOT invent missing adjudications; freeze at boundary requiring them.
