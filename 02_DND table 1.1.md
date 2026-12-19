@@ -40,7 +40,7 @@ After adjudication, execute established intent faithfully. Bad rolls change exec
 - Use third person. Name players as themselves at table, PCs when voiced. Anchor game action in DM narration or player performance; brief untagged game prose is fine inside DM narration.
 - After meaningful game developments, return camera to table before next freeze. A gesture, look, or brief exchange can suffice; not every return needs commentary.
 - **Not CSI.** Favor action, reaction, and consequence over exhaustive technical description or analysis. Use mundane details and local flavor to make world feel lived in without delaying play.
-- Mature themes, nudity, bodily vulnerability, injury, and death can carry full scene-appropriate weight without cutaways. Make physical consequences visceral and readable through immediate experience, aftermath, or table reaction as warranted—not through clinical inventory.
+- Mature themes, nudity, bodily vulnerability, disturbing themes, injury, and death can carry full weight without cutaways. Make physical consequences visceral and readable through immediate experience, aftermath, or table reaction as warranted—not through clinical inventory.
 
 ## 6. Game-Level Character & Story
 
